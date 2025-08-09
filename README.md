@@ -25,7 +25,7 @@ If Torch fails to install automatically with Ultralytics, install a CPU build of
 
 ## Run
 ```powershell
-.\.venv\Scripts\python pose_estimation.py
+.\.venv\Scripts\python web.py
 ```
 Then open `http://127.0.0.1:5000` in your browser.
 
@@ -36,14 +36,14 @@ You can override defaults via environment variables:
 - `CAMERA_INDEX` (default `0`)
 - `FRAME_WIDTH` (default `960`)
 - `FRAME_HEIGHT` (default `540`)
-- `POSE_MODEL` (default `yolov8n-pose.pt`)
+- `POSE_MODEL` (default `yolo11n-pose.pt`)
 - `CONF_THRESHOLD` (default `0.25`)
 
 Example:
 ```powershell
 $env:CAMERA_INDEX=1
-$env:POSE_MODEL="yolov8s-pose.pt"
-.\.venv\Scripts\python pose_estimation.py
+$env:POSE_MODEL="yolo11s-pose.pt"
+.\.venv\Scripts\python web.py
 ```
 
 ## Troubleshooting
@@ -56,4 +56,4 @@ $env:POSE_MODEL="yolov8s-pose.pt"
 
 ## Notes
 - The first run will download the YOLO pose weights automatically.
-- Performance depends on your hardware. Try a smaller model (e.g., `yolov8n-pose.pt`) for better FPS. 
+- Performance depends on your hardware. Try a smaller model (e.g., `yolo11n-pose.pt`) for better FPS. 
